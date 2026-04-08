@@ -1,0 +1,167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D392D5-A6D3-62FD-9C9B-B58479FA7675}|OHCSystem\\OHCSystem.csproj|c:\\users\\komal tiple\\source\\repos\\ohcsystem\\ohcsystem\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D392D5-A6D3-62FD-9C9B-B58479FA7675}|OHCSystem\\OHCSystem.csproj|solutionrelative:ohcsystem\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D392D5-A6D3-62FD-9C9B-B58479FA7675}|OHCSystem\\OHCSystem.csproj|c:\\users\\komal tiple\\source\\repos\\ohcsystem\\ohcsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D392D5-A6D3-62FD-9C9B-B58479FA7675}|OHCSystem\\OHCSystem.csproj|solutionrelative:ohcsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D392D5-A6D3-62FD-9C9B-B58479FA7675}|OHCSystem\\OHCSystem.csproj|c:\\users\\komal tiple\\source\\repos\\ohcsystem\\ohcsystem\\controllers\\medicinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D392D5-A6D3-62FD-9C9B-B58479FA7675}|OHCSystem\\OHCSystem.csproj|solutionrelative:ohcsystem\\controllers\\medicinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D392D5-A6D3-62FD-9C9B-B58479FA7675}|OHCSystem\\OHCSystem.csproj|c:\\users\\komal tiple\\source\\repos\\ohcsystem\\ohcsystem\\models\\ohccontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D392D5-A6D3-62FD-9C9B-B58479FA7675}|OHCSystem\\OHCSystem.csproj|solutionrelative:ohcsystem\\models\\ohccontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D392D5-A6D3-62FD-9C9B-B58479FA7675}|OHCSystem\\OHCSystem.csproj|c:\\users\\komal tiple\\source\\repos\\ohcsystem\\ohcsystem\\controllers\\emailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D392D5-A6D3-62FD-9C9B-B58479FA7675}|OHCSystem\\OHCSystem.csproj|solutionrelative:ohcsystem\\controllers\\emailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D392D5-A6D3-62FD-9C9B-B58479FA7675}|OHCSystem\\OHCSystem.csproj|c:\\users\\komal tiple\\source\\repos\\ohcsystem\\ohcsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D392D5-A6D3-62FD-9C9B-B58479FA7675}|OHCSystem\\OHCSystem.csproj|solutionrelative:ohcsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D392D5-A6D3-62FD-9C9B-B58479FA7675}|OHCSystem\\OHCSystem.csproj|c:\\users\\komal tiple\\source\\repos\\ohcsystem\\ohcsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C1D392D5-A6D3-62FD-9C9B-B58479FA7675}|OHCSystem\\OHCSystem.csproj|solutionrelative:ohcsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D392D5-A6D3-62FD-9C9B-B58479FA7675}|OHCSystem\\OHCSystem.csproj|c:\\users\\komal tiple\\source\\repos\\ohcsystem\\ohcsystem\\dto\\medicinestockcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D392D5-A6D3-62FD-9C9B-B58479FA7675}|OHCSystem\\OHCSystem.csproj|solutionrelative:ohcsystem\\dto\\medicinestockcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D392D5-A6D3-62FD-9C9B-B58479FA7675}|OHCSystem\\OHCSystem.csproj|c:\\users\\komal tiple\\source\\repos\\ohcsystem\\ohcsystem\\models\\medicinestock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D392D5-A6D3-62FD-9C9B-B58479FA7675}|OHCSystem\\OHCSystem.csproj|solutionrelative:ohcsystem\\models\\medicinestock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\OHCSystem\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "OHCSystem\\Controllers\\PatientController.cs",
+              "ToolTip": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\OHCSystem\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "OHCSystem\\Controllers\\PatientController.cs",
+              "ViewState": "AgIAADUBAAAAAAAAAAAUwD4BAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T09:26:35.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmailController.cs",
+              "DocumentMoniker": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\OHCSystem\\Controllers\\EmailController.cs",
+              "RelativeDocumentMoniker": "OHCSystem\\Controllers\\EmailController.cs",
+              "ToolTip": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\OHCSystem\\Controllers\\EmailController.cs",
+              "RelativeToolTip": "OHCSystem\\Controllers\\EmailController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T09:22:52.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\OHCSystem\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "OHCSystem\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\OHCSystem\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "OHCSystem\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T09:22:38.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\OHCSystem\\Program.cs",
+              "RelativeDocumentMoniker": "OHCSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\OHCSystem\\Program.cs",
+              "RelativeToolTip": "OHCSystem\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAtwAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T07:00:57.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\OHCSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "OHCSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\OHCSystem\\appsettings.json",
+              "RelativeToolTip": "OHCSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-20T07:00:50.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OhcContext.cs",
+              "DocumentMoniker": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\OHCSystem\\Models\\OhcContext.cs",
+              "RelativeDocumentMoniker": "OHCSystem\\Models\\OhcContext.cs",
+              "ToolTip": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\OHCSystem\\Models\\OhcContext.cs",
+              "RelativeToolTip": "OHCSystem\\Models\\OhcContext.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAQwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T11:09:09.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MedicineController.cs",
+              "DocumentMoniker": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\OHCSystem\\Controllers\\MedicineController.cs",
+              "RelativeDocumentMoniker": "OHCSystem\\Controllers\\MedicineController.cs",
+              "ToolTip": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\OHCSystem\\Controllers\\MedicineController.cs",
+              "RelativeToolTip": "OHCSystem\\Controllers\\MedicineController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T06:17:14.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MedicineStockCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\OHCSystem\\DTO\\MedicineStockCreateDto.cs",
+              "RelativeDocumentMoniker": "OHCSystem\\DTO\\MedicineStockCreateDto.cs",
+              "ToolTip": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\OHCSystem\\DTO\\MedicineStockCreateDto.cs",
+              "RelativeToolTip": "OHCSystem\\DTO\\MedicineStockCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T06:53:08.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MedicineStock.cs",
+              "DocumentMoniker": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\OHCSystem\\Models\\MedicineStock.cs",
+              "RelativeDocumentMoniker": "OHCSystem\\Models\\MedicineStock.cs",
+              "ToolTip": "C:\\Users\\Komal Tiple\\source\\repos\\OHCSystem\\OHCSystem\\Models\\MedicineStock.cs",
+              "RelativeToolTip": "OHCSystem\\Models\\MedicineStock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T06:41:03.467Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

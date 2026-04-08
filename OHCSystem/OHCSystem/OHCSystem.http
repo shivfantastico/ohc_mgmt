@@ -1,0 +1,6 @@
+@OHCSystem_HostAddress = http://localhost:5241
+
+GET {{OHCSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

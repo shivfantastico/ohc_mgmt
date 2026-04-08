@@ -1,0 +1,96 @@
+@media print {
+    @page {
+      margin: 0.5in;
+    }
+
+    body * {
+      visibility: hidden !important;
+    }
+
+    .print-area,
+    .print-area * {
+      visibility: visible !important;
+    }
+
+    .print-area {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+    }
+
+    html,
+    body {
+      background: #ffffff !important;
+      color: #000000;
+      height: auto;
+    }
+
+    .header,
+    .sidebar,
+    .footer,
+    .hospital-header,
+    .hospital-footer {
+      display: none !important;
+    }
+
+    .app-container,
+    .main-container,
+    .content {
+      margin: 0 !important;
+      padding: 0 !important;
+      background: #ffffff !important;
+      width: 100% !important;
+    }
+
+    .report-hero,
+    .report-actions {
+      display: none;
+    }
+  
+    .report-page {
+        background-color: #ffffff !important;
+        padding: 0 !important;
+        min-height: auto;
+        font-size: 12px;
+    }
+
+    .report-shell {
+      margin: 0;
+      padding: 0;
+      max-width: none;
+    }
+  
+    .report-card {
+      border: none;
+      box-shadow: none;
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      box-sizing: border-box;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .report-card .title {
+      font-size: 18px;
+    }
+
+    .report-section-title {
+      font-size: 12px;
+    }
+
+    .report-personal-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 18px;
+    }
+
+    .report-row,
+    .report-section-title,
+    .report-user-footer {
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+}

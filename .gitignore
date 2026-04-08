@@ -1,0 +1,12 @@
+# Node modules
+
+node_modules
+
+
+
+# Env files
+client/.env
+server/.env
+
+# Optional (recommended)
+.env
